@@ -1,0 +1,11 @@
+{
+  "name": "writebridge-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WriteBridge Android app (Capacitor wrapper)",
+  "dependencies": {
+    "@capacitor/android": "^6.1.0",
+    "@capacitor/cli": "^6.1.0",
+    "@capacitor/core": "^6.1.0"
+  }
+}
